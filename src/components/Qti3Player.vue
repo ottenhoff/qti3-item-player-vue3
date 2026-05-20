@@ -61,6 +61,7 @@ import QtiInlineChoiceInteraction from '@/components/qti/interactions/QtiInlineC
 import QtiEndAttemptInteraction from '@/components/qti/interactions/QtiEndAttemptInteraction.vue'
 import QtiExtendedTextInteraction from '@/components/qti/interactions/QtiExtendedTextInteraction.vue'
 import QtiTextEntryInteraction from '@/components/qti/interactions/QtiTextEntryInteraction.vue'
+import QtiAssociateInteraction from '@/components/qti/interactions/QtiAssociateInteraction.vue'
 import QtiMatchInteraction from '@/components/qti/interactions/QtiMatchInteraction.vue'
 import QtiGapMatchInteraction from '@/components/qti/interactions/QtiGapMatchInteraction.vue'
 import QtiGraphicGapMatchInteraction from '@/components/qti/interactions/QtiGraphicGapMatchInteraction.vue'
@@ -672,6 +673,7 @@ export default {
         .component('qti-extended-text-interaction', QtiExtendedTextInteraction)
         .component('qti-text-entry-interaction', QtiTextEntryInteraction)
         .component('qti-inline-choice-interaction', QtiInlineChoiceInteraction)
+        .component('qti-associate-interaction', QtiAssociateInteraction)
         .component('qti-match-interaction', QtiMatchInteraction)
         .component('qti-gap-match-interaction', QtiGapMatchInteraction)
         .component('qti-graphic-gap-match-interaction', QtiGraphicGapMatchInteraction)

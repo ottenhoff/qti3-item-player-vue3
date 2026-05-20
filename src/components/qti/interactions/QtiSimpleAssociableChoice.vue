@@ -4,6 +4,7 @@
     :data-match-max="matchMax"
     :data-match-min="matchMin"
     :data-match-group="matchGroup"
+    :data-fixed="fixed"
     class="qti-simple-associable-choice">
     <div
       ref="description"
